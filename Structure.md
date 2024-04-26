@@ -45,7 +45,7 @@ Deze bestanden hebben steeds een `.rda` of `.rds` bestand extentie.
 
 Nieuwere versies van dezelfde data worden best opgeslagen als lijst in het `.rda` bestand.
 
-_bvb de wbe_binnengrenzen worden best opgeslagen in wbe_binnengrenzen.rda en zullen als bvb `fistools::wbe_binnengrenzen$2014` ingelezen worden._
+_bvb de wbe_binnengrenzen worden best opgeslagen in wbe_binnengrenzen.rda en zullen als bvb `fistools::wbe_binnengrenzen$2014` ingelezen kunnen worden._
 
 ## src
 Deze folder bevat de scripts om de ruwe data bestanden om te zetten naar `.rda`/`.rds` bestanden.
