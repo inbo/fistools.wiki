@@ -31,7 +31,7 @@ NAMESPACE
 # Root - files
 # Folders
 ## R
-Deze folder bevat de R-scripts van de functies van het package. 
+Deze folder bevat de R-scripts van de functies van de package. 
 
 We hanteren de volgende regels:
 1. slechts 1 functie per bestand 
@@ -39,7 +39,19 @@ We hanteren de volgende regels:
 3. splits functies indien mogelijk
 
 ## data
+Deze folder bevat data bestanden die opgeroepen kunnen worden dmv de package.
 
+Deze bestanden hebben steeds een `.rda` of `.rds` bestand extentie. 
+
+Nieuwere versies van dezelfde data worden best opgeslagen als lijst in het `.rda` bestand.
+
+_bvb de wbe_binnengrenzen worden best opgeslagen in wbe_binnengrenzen.rda en zullen als bvb `fistools::wbe_binnengrenzen$2014` ingelezen worden._
+
+## src
+Deze folder bevat de scripts om de ruwe data bestanden om te zetten naar `.rda`/`.rds` bestanden.
 
 ## data_raw
+Deze folder bevat de ruwe data bestanden vooraleer ze dmv scripts uit src omgezet worden naar `.rda`/`.rds` - bestanden.
+
 ## man
+Deze folder bevat automatisch gegenereerde documentatie obv de scripts in de R - folder.
